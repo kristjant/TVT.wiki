@@ -1,6 +1,9 @@
 Welcome to the TVT wiki!
-<p>Testkeskkond: <a href="http://pastr.kriips.net/">http://pastr.kriips.net/</a></p>
+ 
+**Testkeskkond**: <a href="http://pastr.kriips.net/">http://pastr.kriips.net/</a>
 
 ###**Subheader:**
 * https://github.com/kristjant/TVT/wiki/testing1
 * https://github.com/kristjant/TVT/wiki/testing2
+
+![My Unicorn](https://github.com/unicorn.png)
