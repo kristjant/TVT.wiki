@@ -3,4 +3,4 @@ Welcome to the TVT wiki!
 
 ###**Subheader:**
 * https://github.com/kristjant/TVT/wiki/testing1
-* https://github.com/kristjant/TVT/wiki/testing1
+* https://github.com/kristjant/TVT/wiki/testing2
