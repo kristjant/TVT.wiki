@@ -12,4 +12,4 @@
 1. with
 1. numbers
 
-this not `System.out.println("Hello World!");` code
+this is not `System.out.println("Hello World!");` code
