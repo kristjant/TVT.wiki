@@ -1,5 +1,5 @@
-* Give roles
-* Make new issues
+### * Give roles
+## * Make new issues
 * Someone to keep wiki and code synced
 
     class HelloWorldApp {
